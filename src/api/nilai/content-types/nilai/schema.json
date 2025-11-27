@@ -1,0 +1,47 @@
+{
+  "kind": "collectionType",
+  "collectionName": "nilais",
+  "info": {
+    "singularName": "nilai",
+    "pluralName": "nilais",
+    "displayName": "nilai"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "frz": {
+      "type": "relation",
+      "relation": "manyToOne",
+      "target": "api::frz.frz",
+      "inversedBy": "nilais"
+    },
+    "nilai_tugas": {
+      "type": "decimal"
+    },
+    "nilai_uts": {
+      "type": "decimal"
+    },
+    "nilai_uas": {
+      "type": "decimal"
+    },
+    "nilai_akhir": {
+      "type": "decimal"
+    },
+    "grade": {
+      "type": "enumeration",
+      "enum": [
+        "A",
+        "AB",
+        "B",
+        "BC",
+        "C",
+        "CD",
+        "D",
+        "DE",
+        "E"
+      ]
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "kind": "collectionType",
+  "collectionName": "dosens",
+  "info": {
+    "singularName": "dosen",
+    "pluralName": "dosens",
+    "displayName": "dosen"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "nidn": {
+      "type": "string"
+    },
+    "nama": {
+      "type": "string"
+    },
+    "email": {
+      "type": "string"
+    },
+    "telepon": {
+      "type": "string"
+    },
+    "jabatan": {
+      "type": "string"
+    },
+    "prodi": {
+      "type": "relation",
+      "relation": "manyToOne",
+      "target": "api::prodi.prodi",
+      "inversedBy": "dosens"
+    },
+    "kelazs": {
+      "type": "relation",
+      "relation": "oneToMany",
+      "target": "api::kelaz.kelaz",
+      "mappedBy": "dosen"
+    }
+  }
+}

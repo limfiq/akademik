@@ -1,0 +1,46 @@
+{
+  "kind": "collectionType",
+  "collectionName": "kelazs",
+  "info": {
+    "singularName": "kelaz",
+    "pluralName": "kelazs",
+    "displayName": "kelaz"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "nama_kelas": {
+      "type": "string"
+    },
+    "matakuliahs": {
+      "type": "relation",
+      "relation": "manyToMany",
+      "target": "api::matakuliah.matakuliah",
+      "inversedBy": "kelazs"
+    },
+    "dosen": {
+      "type": "relation",
+      "relation": "manyToOne",
+      "target": "api::dosen.dosen",
+      "inversedBy": "kelazs"
+    },
+    "tahun_akademik": {
+      "type": "string"
+    },
+    "semester": {
+      "type": "enumeration",
+      "enum": [
+        "Ganjil",
+        "Genap"
+      ]
+    },
+    "frz": {
+      "type": "relation",
+      "relation": "manyToOne",
+      "target": "api::frz.frz",
+      "inversedBy": "kelazs"
+    }
+  }
+}

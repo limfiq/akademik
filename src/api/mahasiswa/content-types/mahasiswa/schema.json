@@ -1,0 +1,55 @@
+{
+  "kind": "collectionType",
+  "collectionName": "mahasiswas",
+  "info": {
+    "singularName": "mahasiswa",
+    "pluralName": "mahasiswas",
+    "displayName": "mahasiswa"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "nim": {
+      "type": "string"
+    },
+    "nama": {
+      "type": "string"
+    },
+    "angkatan": {
+      "type": "string"
+    },
+    "jenis_kelamin": {
+      "type": "enumeration",
+      "enum": [
+        "L",
+        "P"
+      ]
+    },
+    "tanggal_lahir": {
+      "type": "date"
+    },
+    "alamat": {
+      "type": "text"
+    },
+    "email": {
+      "type": "string"
+    },
+    "state": {
+      "type": "enumeration",
+      "enum": [
+        "Aktif",
+        "Cuti",
+        "Lulus",
+        "DO"
+      ]
+    },
+    "prodi": {
+      "type": "relation",
+      "relation": "manyToOne",
+      "target": "api::prodi.prodi",
+      "inversedBy": "mahasiswas"
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "kind": "collectionType",
+  "collectionName": "tahun_akademiks",
+  "info": {
+    "singularName": "tahun-akademik",
+    "pluralName": "tahun-akademiks",
+    "displayName": "tahun_akademik"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "tahun_akademik": {
+      "type": "string"
+    },
+    "semester": {
+      "type": "enumeration",
+      "enum": [
+        "Ganjil",
+        "Genap"
+      ]
+    },
+    "status_aktif": {
+      "type": "boolean"
+    }
+  }
+}

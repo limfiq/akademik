@@ -1,0 +1,39 @@
+{
+  "kind": "collectionType",
+  "collectionName": "matakuliahs",
+  "info": {
+    "singularName": "matakuliah",
+    "pluralName": "matakuliahs",
+    "displayName": "matakuliah"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "kode_matakuliah": {
+      "type": "string"
+    },
+    "nama_matakuliah": {
+      "type": "string"
+    },
+    "sks": {
+      "type": "integer"
+    },
+    "semester": {
+      "type": "integer"
+    },
+    "prodi": {
+      "type": "relation",
+      "relation": "manyToOne",
+      "target": "api::prodi.prodi",
+      "inversedBy": "matakuliahs"
+    },
+    "kelazs": {
+      "type": "relation",
+      "relation": "manyToMany",
+      "target": "api::kelaz.kelaz",
+      "mappedBy": "matakuliahs"
+    }
+  }
+}

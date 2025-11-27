@@ -1,0 +1,46 @@
+{
+  "kind": "collectionType",
+  "collectionName": "prodis",
+  "info": {
+    "singularName": "prodi",
+    "pluralName": "prodis",
+    "displayName": "prodi"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "kode_prodi": {
+      "type": "string"
+    },
+    "nama_prodi": {
+      "type": "text"
+    },
+    "jenjang": {
+      "type": "enumeration",
+      "enum": [
+        "D3 ",
+        "S1"
+      ]
+    },
+    "mahasiswas": {
+      "type": "relation",
+      "relation": "oneToMany",
+      "target": "api::mahasiswa.mahasiswa",
+      "mappedBy": "prodi"
+    },
+    "dosens": {
+      "type": "relation",
+      "relation": "oneToMany",
+      "target": "api::dosen.dosen",
+      "mappedBy": "prodi"
+    },
+    "matakuliahs": {
+      "type": "relation",
+      "relation": "oneToMany",
+      "target": "api::matakuliah.matakuliah",
+      "mappedBy": "prodi"
+    }
+  }
+}
